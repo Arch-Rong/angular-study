@@ -1,0 +1,12 @@
+<section class="theme-demo">
+  <h2>全局状态：Service + Signal（主题）</h2>
+  <p class="intro">
+    <code>ThemeService</code> 使用 <code>providedIn: 'root'</code> 注册为单例；
+    下面两个组件互不嵌套，但通过 <code>inject(ThemeService)</code> 共享同一份
+    <code>theme</code> signal。
+  </p>
+  <div class="grid">
+    <app-theme-toggle />
+    <app-theme-status />
+  </div>
+</section>

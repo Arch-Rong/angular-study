@@ -1,0 +1,10 @@
+<main class="app">
+  <h1>Hello, {{ title() }}</h1>
+  <p class="subtitle">根组件 <code>App</code> 正在使用子组件：</p>
+  <app-hello [name]="title()" />
+  <user-profile />
+  <app-lifecycle-shell />
+  <app-theme-demo />
+</main>
+
+<router-outlet />

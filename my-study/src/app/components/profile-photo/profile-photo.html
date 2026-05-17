@@ -1,0 +1,14 @@
+<div class="photo-box">
+  <img class="avatar" [src]="avatarUrl()" alt="用户头像" width="96" height="96" />
+  <button type="button" (click)="randomizeAvatar()">随机更换头像</button>
+
+  <label class="field">
+    <span>备注（双向绑定）</span>
+    <input
+      type="text"
+      [value]="profileNote()"
+      (input)="profileNote.set($any($event.target).value)"
+    />
+  </label>
+  <button type="button" class="secondary" (click)="changeNote()">子组件改备注</button>
+</div>

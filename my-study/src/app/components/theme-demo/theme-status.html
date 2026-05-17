@@ -1,0 +1,6 @@
+<div class="theme-status" [class.is-dark]="themeStore.isDark()">
+  <p class="hint">组件 B（ThemeStatus）— 读取同一份全局状态</p>
+  <p>theme() = <strong>{{ themeStore.theme() }}</strong></p>
+  <p>isDark() = <strong>{{ themeStore.isDark() }}</strong></p>
+  <p>无需 @Input，也无需事件向上传递；ThemeToggle 一改，这里自动更新。</p>
+</div>

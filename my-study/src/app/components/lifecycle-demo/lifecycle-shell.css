@@ -1,0 +1,22 @@
+.shell {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.shell h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.actions button {
+  margin-right: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.hint {
+  color: #64748b;
+  font-style: italic;
+}

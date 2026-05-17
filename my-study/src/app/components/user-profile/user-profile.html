@@ -1,0 +1,8 @@
+<!-- user-profile.html -->
+<h1>User profile</h1>
+
+<!-- 语法糖：[(prop)] = [prop] + (propChange)，父 signal 与子 model 同步 -->
+<profile-photo [(avatarUrl)]="avatarUrl" [(profileNote)]="profileNote" />
+
+<p>父组件当前头像：<code>{{ avatarUrl() }}</code></p>
+<p>父组件当前备注：{{ profileNote() }}</p>

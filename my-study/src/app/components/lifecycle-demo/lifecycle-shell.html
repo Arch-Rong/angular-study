@@ -1,0 +1,17 @@
+<section class="shell">
+  <h2>组件生命周期</h2>
+  <div class="actions">
+    <button type="button" (click)="toggleChild()">
+      {{ showChild() ? '销毁' : '创建' }} 子组件
+    </button>
+    <button type="button" (click)="nextLabel()">切换 label 输入</button>
+  </div>
+
+  @if (showChild()) {
+    <app-lifecycle-demo [label]="label()">
+      <strong>我是投影进来的内容（ng-content）</strong>
+    </app-lifecycle-demo>
+  } @else {
+    <p class="hint">子组件已销毁，可看控制台 ngOnDestroy</p>
+  }
+</section>

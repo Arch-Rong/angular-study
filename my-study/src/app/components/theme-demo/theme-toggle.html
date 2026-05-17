@@ -1,0 +1,8 @@
+<div class="theme-toggle">
+  <p class="hint">组件 A（ThemeToggle）— 修改全局状态</p>
+  <button type="button" (click)="themeStore.toggle()">
+    切换主题（当前：{{ themeStore.label() }}）
+  </button>
+  <button type="button" class="secondary" (click)="themeStore.setTheme('light')">浅色</button>
+  <button type="button" class="secondary" (click)="themeStore.setTheme('dark')">深色</button>
+</div>

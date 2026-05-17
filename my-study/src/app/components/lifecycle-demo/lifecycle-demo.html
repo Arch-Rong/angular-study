@@ -1,0 +1,8 @@
+<div class="lifecycle-card">
+  <h3>生命周期演示 #{{ label() }}</h3>
+  <p>打开浏览器控制台（F12）查看钩子打印顺序。</p>
+  <p class="projected">
+    <ng-content />
+  </p>
+  <p #viewRef class="view-target">这是组件自己的视图（AfterViewInit 后可访问）</p>
+</div>
